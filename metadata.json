@@ -1,0 +1,6 @@
+{
+  "name": "ILP Health System Model: Scenario Explorer",
+  "description": "Model Sistem Kesehatan Integrasi Layanan Primer (ILP) – Penjelajah Skenario untuk analisis kasus investasi dan prioritisasi komponen kebijakan kesehatan primer Kemenkes RI.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
